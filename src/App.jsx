@@ -6,10 +6,12 @@ function App() {
       <header className="App-header">
         <img src="Octocat.png" className="App-logo" alt="logo" />
         <p>
-          GitHub Codespaces <span className="heart">♥️</span> React
+                 <p>
+          Welcome to my soradual.rw! 🚀
         </p>
         <p className="small">
-          Edit <code>src/App.jsx</code> and save to reload.
+          I am building this in GitHub Codespaces.
+        </p>
         </p>
         <p>
           <a
